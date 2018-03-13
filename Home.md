@@ -1,9 +1,7 @@
-`[x*x for x in range(10) if x%2==0]
+1 http://www.baidu.com.cn/ (自动生成链接)
+2 [这是链接内容] (http://www.baidu.com.cn/这是链接地址)
+3 [这是链接内容] (http://www.baidu.com.cn/这是链接地址 "这是链接说明")
+4 [这是链接内容] [1]
 
-文案
-
-```
-#多行代码
-for i in range(10):
-    print i
-```
+文档任意文职（通常是尾部）
+[1]:http://www.baidu.com/这是链接地址 "这是链接说明"
