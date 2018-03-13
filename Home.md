@@ -8,3 +8,5 @@ Welcome to the mydocuments wiki!
 >*这里是引用、斜体*
 
 >**这里是引用、粗体**
+
+~~这是删除线~~
