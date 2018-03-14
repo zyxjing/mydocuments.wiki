@@ -5,3 +5,6 @@
 [链接到Google][2]
 
 [还是链接到baidu][1]
+
+[1]:https://www.baidu.com
+[2]:https://www.google.com
